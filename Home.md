@@ -21,6 +21,7 @@ Planned:
 - Flushed out animations for attacks, movement, etc.
 - Items, abilities, upgrades
 - Overarching progression
+- Hub level
 
 Our goal is to deliver a dynamic feeling combat system as we progress with development.
 
