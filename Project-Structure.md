@@ -1,6 +1,9 @@
 # Project Structure Overview
 This page contains information pertaining to how things are structured within the project files. This shows where different files go, how things are accessed, as well as general guidelines to aim for when adding to the project.
 
+## Script Process Flow
+Planned section for adding a visual of which scripts interact with which systems behind the scenes.
+
 ## Folder Layout
 In the overarching `2D-Game-Dev/Unity Files/Assets` folder, the relevant structure is as such:
 ```
