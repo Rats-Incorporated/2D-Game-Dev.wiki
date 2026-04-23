@@ -1,6 +1,8 @@
 # General Script Documentation
 This page aims to document all the various scripts, their functions, purpose, as well as how they work on a bigger overview level.
 
+# Player Oriented Scripts
+
 ## PlayerController.cs
 This is the script that handles general player movement. It has variables that control acceleration, max speed, as well as how speed is added whilst jumping, falling, etc. It also handles ground friction while not inputting directional buttons `A` or `D`.
 
@@ -37,3 +39,65 @@ The remaining functions are for handling the pity timers, jump timers, as well a
 This script stores the maximum HP value of the player as well as setting it to a new value and updating the UI for it.
 
 `TakeDamage(float)` updates the current HP with the amount of damage taken by the source; this can be imported into other scripts for enemy AI as well as collision to ensure that the player health is properly being interacted with. Following this, it calls `UpdateHealthUI()`, which updates it to the current amount so the player can see how much they have left via the red bar in the top left.
+
+## PlayerAttack.cs
+This script handles the spawning of attack hitboxes as well as ensuring player attack inputs go through.
+
+## PlayerDash.cs
+This script looks to handle and store the variables responsible for the limits on dashing. The actual dashing speed and movement is handled by `PlayerController.cs`, but this script is utilized to ensure there is a global cooldown (GCD) on using the dash action, no top of updating the stamina.
+
+## PlayerInvul.cs
+When the player dashes, they become invulnerable for a short period of time. That specific part is handled by this script.
+
+## PlayerStamina.cs
+Anything to do with removing, adding, and/or updating the stamina variable will pass through this script. Stamina regeneration is also handled within this file.
+
+## ThrowShuri.cs
+Handles the process of spawning and throwing shurikens from the player, as well as updating the UI.
+
+# Enemies / NPCs
+## EnemyDefault.cs
+## FlyBoss.cs
+## TutRat.cs
+## Vult.cs
+## bearboss.cs
+## bee.cs
+## scorpian.cs
+
+# Objects
+## BossDoor.cs
+## CheesePickup.cs
+## Environment_Hazard.cs
+## GarbagePile.cs
+## HPPickup.cs
+## JumpPad.cs
+## Key.cs
+## ShieldPickup.cs
+## Teleporter.cs
+## Weapons.cs
+
+# Systems & Interactions
+## BoxTrigger.cs
+## CameraController.cs
+## CameraShake.cs
+## DamageFlash.cs
+## CameraSpeedZoom.cs
+## Fall.cs
+## HitScript.cs
+## HublevelMenu.cs
+## ItemHover.cs
+## LogicScript.cs
+## Parallax.cs
+## Player_Teleport.cs
+## Scene_exit.cs
+## ShuriMove.cs
+This script specifically handles velocity inheritance and hitbox detection for shurikens.
+
+## TitleButton.cs
+## TutManager.cs
+## Tutscript.cs
+## UIMenuFocus.cs
+## Walkthrough.cs
+## movingplat.cs
+## goal_block_S.cs
+## projectile.cs
