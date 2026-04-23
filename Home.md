@@ -5,23 +5,20 @@ We are a group of students developing a 2D platforming game in the Unity engine!
 Our game currently is in a prototype state. While playable, it is still missing features and polish that we would expect of a fully function version, as well as some bugs. All of these may be subject to change.
 
 Currently working:
-- Character movement animtions
-- Basic attacks
+- Character movement & attack animations
+- Dynamic & manual camera movement
+- Various attacks
 - Enemies w/ basic AI
-- Obstacles
-- Player HP
+- Various obstacles
+- Player HP & stamina system
 - Basic player inventory
 - Level timer
 
 Planned:
 - More complex attack system
-- Attack animations
-- More bosses, enemies, and stages
-- More obstacles
-- Flushed out animations for attacks, movement, etc.
+- More bosses
 - Items, abilities, upgrades
 - Overarching progression
-- Hub level
 
 Our goal is to deliver a dynamic feeling combat system as we progress with development.
 
