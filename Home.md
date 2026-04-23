@@ -1,5 +1,5 @@
 # Welcome!
-We are a group of students developing a 2D platforming game in the Unity engine! We're aiming for something that is inspired by Dead Cells, Hollow Knight, and various other games in the genre.
+We are a group of students developing a 2D platforming game in the Unity engine! Originally, this project was inspired by metroidvania style games like Hollow Knight & Dead Cells, but as development has continued, the game has shifted to be more in line with an action platformer.
 
 ## Current State
 Our game currently is in a prototype state. While playable, it is still missing features and polish that we would expect of a fully function version, as well as some bugs. All of these may be subject to change.
