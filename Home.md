@@ -27,6 +27,6 @@ Right now we are aiming to release this game to Windows PC users, if not a more 
 
 In terms of where we will be launching our game, that is TBD.
 
-## Example Images
-<img width="982" height="541" alt="example_img" src="https://github.com/user-attachments/assets/ab74be45-6fc6-4345-a526-d2ae03519fbd" />
-<img width="984" height="545" alt="example_img2" src="https://github.com/user-attachments/assets/dcbe7ec4-7b4d-4d91-9d59-032787c5b1d2" />
+## What the Game Looks Like
+<img width="854" height="480" alt="flurry" src="https://github.com/user-attachments/assets/ec3274f5-78ad-434e-9377-b401fe787b7e" />
+<img width="854" height="480" alt="dash" src="https://github.com/user-attachments/assets/a074872e-ba9e-436d-ae83-16472e1bf96f" />
