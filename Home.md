@@ -7,18 +7,17 @@ Our game currently is in a prototype state. While playable, it is still missing 
 Currently working:
 - Character movement & attack animations
 - Dynamic & manual camera movement
-- Various attacks
+- Various attacks & combat sequences
 - Enemies w/ basic AI
+- More complex boss fights
 - Various obstacles
 - Player HP & stamina system
-- Basic player inventory
 - Level timer
+- Completed UI with interactable objects
 
 Planned:
-- More complex attack system
-- More bosses
-- Items, abilities, upgrades
-- Overarching progression
+- Overarching plot / story
+- Sound implementation
 
 Our goal is to deliver a dynamic feeling combat system as we progress with development.
 
